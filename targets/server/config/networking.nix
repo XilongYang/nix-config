@@ -5,7 +5,7 @@
 
   networking.hosts = { };
 
-  networking.firewall.allowedTCPPorts = [ 8000 ];
+  networking.firewall.allowedTCPPorts = [ 8000 8001 ];
   networking.interfaces.eth0.ipv4.addresses = [
     {
       address = "10.5.27.10";

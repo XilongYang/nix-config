@@ -1,8 +1,13 @@
+{ lib, ... }:
 {
   programs.ssh = {
     enable = true;
     enableDefaultConfig = false;
     settings = {
+      "nix" = lib.hm.dag.entryBefore [ "*" ] {
+        HostName = "10.5.27.10";
+        User = "xilong";
+      };
       "*" = {
         ForwardAgent = false;
         AddKeysToAgent = "no";

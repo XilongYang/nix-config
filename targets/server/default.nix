@@ -23,6 +23,7 @@
     ./config/virtualisation.nix
     ./services/btrbk.nix
     ./services/gpg-agent.nix
+    ./services/paste.nix
     ./services/podcast-dl.nix
     ./services/rss-digest.nix
     ./services/sshd.nix

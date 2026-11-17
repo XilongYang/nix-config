@@ -2,6 +2,7 @@
   programs.zsh = {
     shellAliases = {
       ls = "ls --color=auto";
+      pd = "ssh nix pd";
     };
 
     initContent = ''

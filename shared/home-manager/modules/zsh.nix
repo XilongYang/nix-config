@@ -9,7 +9,6 @@
     shellAliases = {
       xnix-gc = "sudo nix store gc --debug";
       vim = "nvim";
-      pd = "curl -F \"c=@-\" \"https://fars.ee/\"";
       kiln = "nix run --refresh github:XilongYang/kiln";
     };
     initContent = ''
