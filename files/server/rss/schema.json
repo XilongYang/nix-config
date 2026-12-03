@@ -18,7 +18,7 @@
     },
     "sections": {
       "type": "array",
-      "description": "Grouped by subject, the group that matters most first. A group holding one entry is still a group.",
+      "description": "Grouped by subject, the `blogs` entries in the opening section and the rest ordered with the group that matters most first. A group holding one entry is still a group.",
       "items": {
         "type": "object",
         "additionalProperties": false,

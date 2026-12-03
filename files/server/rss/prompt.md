@@ -18,8 +18,12 @@ How to edit:
   has consequence, drop press-release churn, listicles, celebrity items, pure
   market noise, and anything whose whole content is its headline. Put what you
   dropped in `dropped` so the reader can see your taste and correct it.
-- **Order by what matters**, not by feed or by time. The reader opens this once
-  a day and may only read the first section.
+- **Blogs first, then order by what matters.** Every `blogs` entry goes in the
+  opening section: the reader follows those people deliberately and wants them
+  ahead of the firehose, however large the day's news is. An entry merged from a
+  blog and a news item counts as a blog entry and stays there. Order what
+  follows by consequence, not by feed or by time -- the reader opens this once a
+  day and may only read the first section.
 - **Write each entry in the language its source wrote in.** A Chinese post gets
   a Chinese title and a Chinese summary; an English one gets English. Do not
   translate, in either direction -- the reader subscribed to these feeds in
